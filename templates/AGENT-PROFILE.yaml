@@ -1,0 +1,27 @@
+# Illustrative schema, not a validated runtime configuration.
+schema_version: 1
+id: example-local-agent
+runtime:
+  name: example-cli
+  version: unknown
+  launch_method: cli
+model:
+  provider: ollama
+  name: replace-me
+  version: unknown
+capabilities:
+  structured_tool_events: unknown
+  pause_resume: unknown
+  terminal_capture: true
+  git_access: configurable
+  mcp: unknown
+limits:
+  context_tokens: null
+  spending_limit: null
+security:
+  workspace_isolation: required
+  approval_policy: project-defined
+qualification:
+  last_tested_utc: null
+  results_uri: null
+  notes: not yet evaluated
